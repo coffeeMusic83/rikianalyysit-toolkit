@@ -10,8 +10,7 @@ oikeita ilmoituksia, henkilötietoja tai kuvia.
 Oikean tiedon kerääminen ja käsittely tällä alueella vaatii yhteistyötä
 asiantuntijaorganisaatioiden ja viranomaisten kanssa — yksittäisen
 kehittäjän ei tule kaapia tai tallentaa oikeita ilmoituksia tai kuvia.
-Tämä projekti opettaa tekniikan, jotta osaaminen on valmiina, kun
-liittyy oikeaan hankkeeseen (ks. alla).
+Tämä projekti opettaa tekniikkaa, jota tarvitaan tämänkaltaisissa tehtävissä ja projekteissa.
 
 ## Moduulit
 
