@@ -10,8 +10,8 @@ oikeita ilmoituksia, henkilötietoja tai kuvia.
 Oikean tiedon kerääminen ja käsittely tällä alueella vaatii yhteistyötä
 asiantuntijaorganisaatioiden ja lainvalvonnan kanssa — yksittäisen
 kehittäjän ei tule kaapia tai tallentaa oikeita ilmoituksia tai kuvia.
-Tämä projekti opettaa **tekniikan**, jotta osaaminen on valmiina, kun
-liityt oikeaan hankkeeseen (ks. alla).
+Tämä projekti opettaa tekniikan, jotta osaaminen on valmiina, kun
+liittyy oikeaan hankkeeseen (ks. alla).
 
 ## Moduulit
 
@@ -51,10 +51,10 @@ Kun tekniikka on hallussa, tehokkain tapa auttaa oikeasti on liittyä
 olemassa oleviin hankkeisiin, joilla on jo pääsy oikeaan dataan ja
 yhteydet viranomaisiin:
 
-- **Tech Against Trafficking** – teknologia-alan koalitio
-- **Thorn** – lastensuojelu- ja anti-trafficking-teknologia, Spotlight-työkalu
-- **Marinus Analytics (Traffic Jam)** – kaupallinen esimerkki alan teknologiasta
-- **DataKind** – yhdistää data-osaajia järjestöihin ("data for good")
+- Tech Against Trafficking – teknologia-alan koalitio
+- Thorn – lastensuojelu- ja anti-trafficking-teknologia, Spotlight-työkalu
+- Marinus Analytics (Traffic Jam) – kaupallinen esimerkki alan teknologiasta
+- DataKind – yhdistää data-osaajia järjestöihin ("data for good")
 - Kansalliset ihmiskaupan uhrien auttamisjärjestelmät ja poliisin vihjepalvelut
 
 Suomessa epäilyistä voi ilmoittaa myös suoraan poliisille tai
@@ -78,8 +78,7 @@ git push -u origin main
 
 ## Oikean datan käyttöönotto
 
-**Lue tämä ennen kuin vaihdat synteettisen datan oikeaan.** Oikean
-datan käyttö vaatii aina asianmukaisen käsittelyperusteen (GDPR),
+Oikean datan käyttö vaatii aina asianmukaisen käsittelyperusteen (GDPR),
 useimmiten viranomaisen tai järjestön kanssa tehdyn yhteistyön/luvan.
 Tämä repositorio ei sisällä eikä tarjoa mitään verkkokaapinta- tai
 datankeräyslogiikkaa — se olettaa, että data on jo laillisesti
@@ -89,7 +88,7 @@ kerätty ja saatavilla.
 
 Kaikki datan lataus on eristetty tiedostoon `data_loader.py`.
 Muuta analyysikoodia (`risk_classifier.py`, `network_analysis.py`,
-`image_dedup.py`, `dashboard.py`) **ei tarvitse koskea**, kunhan
+`image_dedup.py`, `dashboard.py`) ei tarvitse koskea, kunhan
 uusi data noudattaa samaa muotoa (schema on dokumentoitu
 `data_loader.py`:n alussa: sarakkeet `id`, `text`, valinnaisesti
 `phone`, `email`, `label`).
@@ -116,7 +115,7 @@ korvataan tällöin
 st.session_state.df = load_from_csv("polku/oikeaan_dataan.csv")
 ```
 
-**Lisäksi ennen tuotantokäyttöä:**
+Lisäksi ennen tuotantokäyttöä:
 - Kouluta `risk_classifier.py`:n malli uudelleen asiantuntijoiden
   validoimalla datalla — synteettisellä datalla koulutettu malli ei
   ole tarkka oikeaan käyttöön
