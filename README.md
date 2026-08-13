@@ -1,14 +1,14 @@
 # Riskianalyysityökalut — oppimisprojekti
 
 Portfolio-/harjoitteluprojekti, joka demonstroi tekniikoita, joita
-käytetään ihmiskaupan torjuntaan tähtäävissä työkaluissa. **Kaikki data
-on synteettistä (keksittyä)** — projektissa ei käsitellä eikä kerätä
+käytetään ihmiskaupan torjuntaan tähtäävissä työkaluissa. Kaikki data
+on synteettistä (keksittyä) — projektissa ei käsitellä eikä kerätä
 oikeita ilmoituksia, henkilötietoja tai kuvia.
 
 ## Miksi synteettinen data?
 
 Oikean tiedon kerääminen ja käsittely tällä alueella vaatii yhteistyötä
-asiantuntijaorganisaatioiden ja lainvalvonnan kanssa — yksittäisen
+asiantuntijaorganisaatioiden ja viranomaisten kanssa — yksittäisen
 kehittäjän ei tule kaapia tai tallentaa oikeita ilmoituksia tai kuvia.
 Tämä projekti opettaa tekniikan, jotta osaaminen on valmiina, kun
 liittyy oikeaan hankkeeseen (ks. alla).
