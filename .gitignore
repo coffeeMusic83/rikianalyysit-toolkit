@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Generoitu data ja mallit (luodaan skripteillä, ei kuulu versionhallintaan)
+synthetic_listings.csv
+risk_model.joblib
+network.png
+sample_images/
+
+# Streamlit
+.streamlit/
+
+# Käyttöjärjestelmä
+.DS_Store
+Thumbs.db
+
+# Editorit
+.vscode/
+.idea/
