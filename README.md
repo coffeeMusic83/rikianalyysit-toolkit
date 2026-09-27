@@ -79,7 +79,7 @@ git push -u origin main
 
 Oikean datan käyttö vaatii aina asianmukaisen käsittelyperusteen (GDPR),
 useimmiten viranomaisen tai järjestön kanssa tehdyn yhteistyön/luvan.
-Tämä repositorio ei sisällä eikä tarjoa mitään verkkokaapinta- tai
+Tämä repositorio ei sisällä eikä tarjoa mitään verkkokaavinta- tai
 datankeräyslogiikkaa — se olettaa, että data on jo laillisesti
 kerätty ja saatavilla.
 
