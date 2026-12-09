@@ -8,7 +8,7 @@ pakattu, väriä säädetty). Näin voidaan tunnistaa sama kuva eri
 lähteistä/ilmoituksista ilman että kuvan tarvitsee olla pikselilleen
 identtinen.
 
-Tämä versio toimii mille tahansa kuvakansiolle — käytä omia,
+Tämä versio toimii mille tahansa kuvakansiolle — käytetään omia,
 laillisia testikuvia (esim. omia valokuvia) kokeiluun. EI ole
 tarkoitettu oikean, arkaluontoisen kuvamateriaalin käsittelyyn.
 """
