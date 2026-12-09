@@ -25,12 +25,12 @@ moduulit (risk_classifier.py, network_analysis.py) viittaavat suoraan:
   text    : str           - analysoitava teksti
   phone   : str tai None  - yhteystieto (voi puuttua)
   email   : str tai None  - yhteystieto (voi puuttua)
-  label   : int (0/1)     - VAIN jos opetat mallia uudelleen; jätä
-                             pois jos käytät jo koulutettua mallia
+  label   : int (0/1)     - VAIN jos opetetaan mallia uudelleen; jätetään
+                             pois jos käytetään jo koulutettua mallia
                              (ks. risk_classifier.py: joblib.load)
 
-Jos oikea lähde tuottaa eri sarakenimiä, tee muunnos TÄSSÄ
-tiedostossa (esim. rename-kutsulla) - älä muuta analyysikoodia.
+Jos oikea lähde tuottaa eri sarakenimiä, tehdään muunnos TÄSSÄ
+tiedostossa (esim. rename-kutsulla) - ei muuteta analyysikoodia.
 """
 
 import pandas as pd
@@ -51,17 +51,17 @@ def load_from_internal_api(endpoint_url: str, api_key_env_var: str) -> pd.DataFr
     sellaisenaan, koska se vaatii oikean organisaation API:n.
 
     Tarkoitettu tilanteeseen, jossa data tulee esim. organisaation
-    omasta CRM:stä tai tapausten hallintajärjestelmästä, johon
-    sinulla on asianmukainen käyttöoikeus.
+    omasta CRM:stä tai tapausten hallintajärjestelmästä, ja johon
+    on asianmukainen käyttöoikeus.
     """
     import os
-    import requests  # lisää requirements.txt:hen jos käytät tätä
+    import requests  # lisätään requirements.txt:hen jos käytetään tätä
 
     api_key = os.environ.get(api_key_env_var)
     if not api_key:
         raise RuntimeError(
             f"Ympäristömuuttuja {api_key_env_var} puuttuu. "
-            "Älä koskaan kovakoodaa API-avaimia tiedostoon."
+            "Ei koskaan kovakoodata API-avaimia tiedostoon."
         )
 
     response = requests.get(
@@ -91,7 +91,7 @@ def _validate_schema(df: pd.DataFrame):
             f"Löytyneet sarakkeet: {list(df.columns)}"
         )
     if df["text"].isna().any():
-        raise ValueError("'text'-sarakkeessa on tyhjiä arvoja - tarkista lähdedata.")
+        raise ValueError("'text'-sarakkeessa on tyhjiä arvoja - tarkistetaan lähdedata.")
 
 
 if __name__ == "__main__":
