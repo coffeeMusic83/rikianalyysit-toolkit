@@ -26,8 +26,8 @@ Tämä projekti opettaa tekniikkaa, jota tarvitaan tämänkaltaisissa tehtäviss
 ## Asennus (GitHubista)
 
 ```bash
-git clone https://github.com/KAYTTAJANIMI/riskianalyysi-toolkit.git
-cd riskianalyysi-toolkit
+git clone https://github.com/coffeeMusic83/rikianalyysit-toolkit.git
+cd rikianalyysit-toolkit
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -58,22 +58,6 @@ yhteydet viranomaisiin:
 
 Suomessa epäilyistä voi ilmoittaa myös suoraan poliisille tai
 Ihmiskaupan uhrien auttamisjärjestelmälle.
-
-## Oman kopion vieminen GitHubiin
-
-1. Luo tyhjä repositorio GitHubissa (älä lisää README/gitignore/lisenssiä siellä, ne ovat jo tässä)
-2. Aja paikallisesti tämän kansion sisällä:
-
-```bash
-git init
-git add .
-git commit -m "Ensimmäinen versio: riskianalyysityökalut"
-git branch -M main
-git remote add origin https://github.com/KAYTTAJANIMI/REPON-NIMI.git
-git push -u origin main
-```
-
-`.gitignore` huolehtii siitä, ettei generoitua dataa (`synthetic_listings.csv`), koulutettua mallia (`risk_model.joblib`) tai muita väliaikaistiedostoja päädy vahingossa repositorioon — ne syntyvät uudestaan skriptejä ajamalla.
 
 ## Oikean datan käyttöönotto
 
